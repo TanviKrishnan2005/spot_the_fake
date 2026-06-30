@@ -1,0 +1,14 @@
+# Core — always needed
+Pillow>=8.0.0
+numpy>=1.21.0
+opencv-python>=4.5.0
+scikit-learn>=1.0.0
+
+# Deep features — strongly recommended (gets accuracy from ~88% to ~97%)
+# Install with:  pip install torch torchvision
+# Download size: ~2 GB (one time only)
+torch>=1.9.0
+torchvision>=0.10.0
+
+# Optional — only for the live camera demo (demo/server.py)
+# flask>=2.0.0
